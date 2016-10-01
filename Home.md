@@ -1,0 +1,3 @@
+A video analysis project for monitoring a few simple rat mazes for pharmacological laboratory experiments. To be implemented in C# as a WPF desktop app, using the EmguCV (OpenCV) library; will consume video feed from CCTV through FTP.
+
+Proyecto de análisis de video para el monitoreo de algunos laberintos para ratas para experimentos de un laboratorio de farmacología. Se implementará en C# como una app de escritorio WPF, usando la librería EmguCV (OpenCV); obtendrá el _feed_ de video desde CCTV mediante FTP.
